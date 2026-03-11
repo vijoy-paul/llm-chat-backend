@@ -9,7 +9,7 @@
     "dev": "netlify dev"
   },
   "dependencies": {
-    "express": "^4.21.2",
+    "express": "^4.22.1",
     "cors": "^2.8.5",
     "node-fetch": "^2.7.0",
     "dotenv": "^17.2.1",
